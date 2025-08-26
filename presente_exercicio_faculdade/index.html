@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>presente</title>
+</head>
+<body>
+    <img src="img/presente-fechado.gif" alt="presente-fechado"
+    id="presente"
+    onclick="abrirFecharPresente()">
+    
+    <script>
+        function abrirFecharPresente(){
+            let presente = document.querySelector('#presente');
+            if (presente.alt === 'presente-fechado'){
+                presente.src ='img/presente-aberto.gif';
+                presente.alt ='presente-aberto';
+            } else {
+                presente.src='img/presente-fechado.gif';
+                presente.alt='presente-fechado';
+            }
+        }
+    </script>
+</body>
+</html>
